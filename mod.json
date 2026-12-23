@@ -1,0 +1,43 @@
+{
+  "id": "usb-sounds",
+  "name": "USB sounds",
+  "version": "0.1.1",
+  "description": "Plays a sound when a USB device goes in or out, and announces drives.",
+  "author": "5192570",
+  "repository": "https://github.com/5192570/tessel-mod-usb-sounds",
+  "license": "GPL-3.0-or-later",
+  "kind": "helper",
+  "component": "tessel-notifications",
+  "tessel": [
+    "0.1.0-7"
+  ],
+  "tessel_mods": "0.2.0",
+  "helper": "helper.py",
+  "settings": {
+    "plugged": {
+      "type": "sound",
+      "label": "Sound for plugging in",
+      "default": "soft",
+      "sounds": {"soft": "Soft", "wood": "Wood", "glass": "Glass", "system": "Linux standard", "none": "No sound"}
+    },
+    "unplugged": {
+      "type": "sound",
+      "label": "Sound for unplugging",
+      "default": "soft",
+      "sounds": {"soft": "Soft", "wood": "Wood", "glass": "Glass", "system": "Linux standard", "none": "No sound"}
+    },
+    "volume": {
+      "type": "number",
+      "label": "Volume of these sounds, in percent",
+      "default": 60,
+      "min": 5,
+      "max": 100,
+      "whole": true
+    },
+    "notify": {
+      "type": "switch",
+      "label": "Show a notification for drives",
+      "default": true
+    }
+  }
+}
